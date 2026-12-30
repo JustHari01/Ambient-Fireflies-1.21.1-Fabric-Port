@@ -1,0 +1,6 @@
+Ambient Fireflies 1.4.0 by Anxietie. GPL-3.0-only.
+https://github.com/Anxietie/Fireflies/tree/eece4b08c1ab62e4655b4640a66eb1b31e2170e0
+Modified 2026-12-31 by JustHari01 for Minecraft 1.21.1. Changes include item
+components, data tracking, spawning, rendering, recipes, brewing, optional
+dynamic lighting, metadata and tests. Replaced the custom render layer and
+its accessor with the vanilla emissive layer.

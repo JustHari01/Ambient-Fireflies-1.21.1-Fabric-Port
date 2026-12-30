@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "anxff",
+  "version": "${version}",
+  "name": "Ambient Fireflies (UNOFFICIAL)",
+  "description": "Adds fireflies to the game",
+  "authors": [
+    "Anxietie"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/ambient-fireflies",
+    "sources": "https://github.com/JustHari01/Ambient-Fireflies-1.21.1-Fabric-Port"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/anxff/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mod.AmbientFireflies"
+    ],
+    "client": [
+      "com.mod.AmbientFirefliesClient"
+    ],
+    "dynamiclights": [
+      "com.mod.compat.dynamiclights.DynamicLights"
+    ]
+  },
+  "mixins": [
+    "anxff.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "lambdynlights": ">=3.1.4"
+  }
+}
